@@ -1,5 +1,7 @@
 # Lab 10 - Genomic Visualization
 
+Solutions are in comparison/
+
 ## Objectives
 
 - Learn about the common choices and strategies for normalization, and binning
